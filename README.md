@@ -45,7 +45,7 @@ Project chartering · SMART objective setting · scope definition · stakeholder
 
 ## Use of AI tools
 
-ChatGPT and Microsoft Copilot were used to generate initial ideas for the document's presentation and to refine structure, clarity and tone. The analysis, planning content and assessments are the author's own. *(Confirm this matches your institution's declaration.)*
+ChatGPT and Microsoft Copilot were used to generate initial ideas for the document's presentation and to refine structure, clarity and tone. The analysis, planning content and assessments are the author's own. 
 
 ## Author
 
